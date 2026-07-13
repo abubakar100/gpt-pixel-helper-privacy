@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy — OpenAI Pixel Helper</title>
+    <style>
+        body {
+            font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #202123;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+            line-height: 1.6;
+        }
+        h1 { font-size: 26px; margin-bottom: 4px; }
+        h2 { font-size: 18px; margin-top: 28px; }
+        .muted { color: #6e6e80; font-size: 14px; }
+        code { background: #f2f3f5; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+        ul { padding-left: 22px; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy — OpenAI Pixel Helper</h1>
+    <p class="muted">Last updated: July 13, 2026</p>
+
+    <p>
+        OpenAI Pixel Helper is a developer tool (a Chrome extension) that helps merchants and
+        developers verify that the OpenAI ads pixel (<code>oaiq</code>) is installed correctly on a
+        web page. It shows which pixel IDs are initialized and which tracking events fire while you
+        browse.
+    </p>
+
+    <h2>Data collection</h2>
+    <p><strong>We do not collect, store, transmit, sell, or share any user data.</strong></p>
+    <ul>
+        <li>The extension has no backend. It never sends any data to us or to any third party.</li>
+        <li>Everything the extension detects (pixel IDs, event names and parameters, network
+            request metadata) is kept only in your browser's temporary session storage, per tab,
+            and is deleted automatically when the tab is closed or the browser exits.</li>
+        <li>The extension contains no analytics, no telemetry, and no remote code.</li>
+    </ul>
+
+    <h2>Why the extension needs its permissions</h2>
+    <ul>
+        <li><strong>Access to all websites:</strong> the OpenAI pixel can be installed on any
+            website, so the helper must be able to inspect whichever page you choose to open —
+            the same model used by similar pixel-debugging tools.</li>
+        <li><strong>webRequest:</strong> used only to observe requests to OpenAI pixel endpoints
+            (<code>bzr.openai.com</code>, <code>bzrcdn.openai.com</code>) so the extension can
+            confirm the SDK loaded and events were sent. Request contents are shown to you locally
+            and never leave your browser.</li>
+        <li><strong>storage:</strong> stores the per-tab detection results in session storage only.</li>
+        <li><strong>tabs:</strong> reads the active tab's URL to show which site is being inspected.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>
+        If the extension's behaviour ever changes in a way that affects privacy, this page will be
+        updated before the new version is published.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+        Questions about this policy or the extension:
+        <a href="mailto:shaabubakar100@gmail.com">shaabubakar100@gmail.com</a>
+    </p>
+</body>
+</html>
